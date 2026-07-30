@@ -10,10 +10,11 @@
         icon.style.setProperty('position', 'absolute', 'important');
         icon.style.setProperty('left', 'auto', 'important');
         icon.style.setProperty('top', 'auto', 'important');
-        icon.style.setProperty('right', asset === 'weather.png' ? '20px' : '32px', 'important');
-        icon.style.setProperty('bottom', asset === 'weather.png' ? '-14px' : '6px', 'important');
+        // The two artwork files have different transparent margins; these values align their visible edges.
+        icon.style.setProperty('right', asset === 'weather.png' ? '8px' : '20px', 'important');
+        icon.style.setProperty('bottom', asset === 'weather.png' ? '-28px' : '6px', 'important');
         icon.style.setProperty('z-index', '5', 'important');
-        icon.style.setProperty('transform', 'none', 'important');
+        icon.style.removeProperty('transform');
         if (asset === 'weather.png') {
           icon.style.setProperty('width', '210px', 'important');
           icon.style.setProperty('height', 'auto', 'important');

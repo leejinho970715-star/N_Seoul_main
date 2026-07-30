@@ -87,9 +87,9 @@
     renderStack();
   }
 
-  // Restaurant: slow inertial horizontal swiper with a long progress bar.
+  // Legacy restaurant swiper (disabled in favour of the hands-free carousel below).
   const restaurantRail = document.querySelector('.rst-carousel');
-  if (restaurantRail) {
+  if (false && restaurantRail) {
     const track = restaurantRail.firstElementChild;
     const slides = track ? [...track.children] : [];
     if (track) track.style.paddingRight = '32px';
@@ -154,6 +154,62 @@
     updateScrollDistance();
     syncRailToPageScroll();
     requestAnimationFrame(renderRail);
+  }
+
+  // Restaurant: slow automatic rolling with no horizontal drag or scroll interaction.
+  if (restaurantRail) {
+    const track = restaurantRail.firstElementChild;
+    const slides = track ? [...track.children] : [];
+    const section = restaurantRail.closest('section');
+    const rstTop = section?.querySelector('.rst-top');
+    const rstBottom = section?.querySelector('.rst-bot');
+    section?.classList.add('rst-section');
+
+    // The two display words cross into the section from opposite sides.
+    if (rstTop) rstTop.style.transform = 'translate3d(-140px, 0, 0)';
+    if (rstBottom) rstBottom.style.transform = 'translate3d(140px, 0, 0)';
+
+    const staticControls = section && $$('.lucide-chevron-left,.lucide-chevron-right', section)[0]?.closest('button')?.parentElement;
+    staticControls?.remove();
+
+    const progress = document.createElement('div');
+    progress.className = 'restaurant-progress';
+    progress.innerHTML = '<span class="restaurant-progress__fill"></span>';
+    restaurantRail.insertAdjacentElement('afterend', progress);
+    const progressFill = progress.firstElementChild;
+    const slideControls = document.createElement('div');
+    slideControls.className = 'restaurant-controls';
+    slideControls.innerHTML = '<button type="button" class="restaurant-control restaurant-control--prev" aria-label="Previous restaurant">‹</button><button type="button" class="restaurant-control restaurant-control--next" aria-label="Next restaurant">›</button>';
+    progress.insertAdjacentElement('afterend', slideControls);
+    let active = 0;
+    const maxOffset = () => Math.max(0, track.scrollWidth - restaurantRail.clientWidth);
+    const renderRail = instant => {
+      const offset = Math.min(slides[active]?.offsetLeft || 0, maxOffset());
+      track.style.transition = instant ? 'none' : 'transform 1.5s cubic-bezier(.22,1,.36,1)';
+      track.style.transform = `translate3d(${-offset}px, 0, 0)`;
+      const ratio = slides.length > 1 ? active / (slides.length - 1) : 0;
+      progressFill.style.width = `${Math.max(8, ratio * 100)}%`;
+      const railCenter = offset + restaurantRail.clientWidth / 2;
+      const featured = slides.reduce((closestIndex, slide, index) => {
+        const closest = slides[closestIndex];
+        return Math.abs(slide.offsetLeft + slide.offsetWidth / 2 - railCenter) < Math.abs(closest.offsetLeft + closest.offsetWidth / 2 - railCenter) ? index : closestIndex;
+      }, 0);
+      slides.forEach((slide, index) => {
+        slide.classList.toggle('is-featured', index === featured);
+        slide.classList.toggle('is-muted', Math.abs(index - featured) > 1);
+      });
+    };
+    const moveBy = direction => {
+      active = (active + direction + slides.length) % slides.length;
+      renderRail(false);
+    };
+    slideControls.querySelector('.restaurant-control--prev').addEventListener('click', () => moveBy(-1));
+    slideControls.querySelector('.restaurant-control--next').addEventListener('click', () => moveBy(1));
+    window.addEventListener('resize', () => renderRail(true));
+    renderRail(true);
+    window.setInterval(() => {
+      moveBy(1);
+    }, 5200);
   }
 
   // Gift Goods: scroll-progress parallax with counter-moving product tiles, inspired by the referenced split-motion section.
