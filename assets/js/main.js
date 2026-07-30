@@ -62,12 +62,13 @@
     const listButtons = [...eventList.querySelectorAll(':scope > button')].slice(0, cards.length);
     let active = cards.length - 1;
     const renderStack = () => {
+      const compactStack = window.matchMedia('(max-width: 767px)').matches;
       cards.forEach((card, index) => {
         const depth = (active - index + cards.length) % cards.length;
         card.style.zIndex = String(30 - depth);
         card.style.opacity = depth > 3 ? '0' : String(1 - depth * .08);
         card.style.pointerEvents = depth === 0 ? 'auto' : 'none';
-        card.style.transform = `translateX(${depth * 17}px) translateY(${depth * 3}px) rotate(${depth * 5}deg)`;
+        card.style.transform = `translateX(${depth * (compactStack ? 8 : 17)}px) translateY(${depth * (compactStack ? 2 : 3)}px) rotate(${depth * (compactStack ? 0 : 5)}deg)`;
         card.classList.toggle('is-top', depth === 0);
       });
       listButtons.forEach((button, index) => {
@@ -84,6 +85,7 @@
     let dragStart = null;
     eventStack.addEventListener('pointerdown', event => { dragStart = event.clientX; eventStack.setPointerCapture(event.pointerId); });
     eventStack.addEventListener('pointerup', event => { if (dragStart === null) return; const delta = event.clientX - dragStart; select(Math.abs(delta) < 18 ? active - 1 : active + (delta < 0 ? 1 : -1)); dragStart = null; });
+    window.addEventListener('resize', renderStack);
     renderStack();
   }
 
