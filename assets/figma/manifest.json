@@ -1,0 +1,621 @@
+{
+  "assets": [
+    {
+      "contentType": "",
+      "id": "50a726eae38acc24",
+      "kind": "stylesheet",
+      "name": "864820ecbf5d25171826853f1518b0819bea4f65.css",
+      "path": "C:\\Users\\EZEN\\AppData\\Local\\Temp\\browser-use\\assets\\d9af3b21-7038-4df7-8bdb-d71d169b0109\\50a726eae38acc24.css",
+      "url": "https://person-mild-76525440.figma.site/_components/v2/864820ecbf5d25171826853f1518b0819bea4f65.css"
+    },
+    {
+      "contentType": "",
+      "id": "f278d5480a39d3b7",
+      "kind": "stylesheet",
+      "name": "css2",
+      "path": "C:\\Users\\EZEN\\AppData\\Local\\Temp\\browser-use\\assets\\d9af3b21-7038-4df7-8bdb-d71d169b0109\\f278d5480a39d3b7",
+      "url": "https://fonts.googleapis.com/css2?family=Montserrat:wght@700;900&family=Nanum+Myeongjo:wght@800&display=swap"
+    },
+    {
+      "contentType": "",
+      "id": "634a8cf5af7dc7c1",
+      "kind": "stylesheet",
+      "name": "pretendard.css",
+      "path": "C:\\Users\\EZEN\\AppData\\Local\\Temp\\browser-use\\assets\\d9af3b21-7038-4df7-8bdb-d71d169b0109\\634a8cf5af7dc7c1.css",
+      "url": "https://cdn.jsdelivr.net/gh/orioncactus/pretendard/dist/web/static/pretendard.css"
+    },
+    {
+      "contentType": "font/woff2",
+      "id": "fdf1e438b88565b1",
+      "kind": "font",
+      "name": "NanumMyeongjoExtraBold_2-english.woff2",
+      "path": "C:\\Users\\EZEN\\AppData\\Local\\Temp\\browser-use\\assets\\d9af3b21-7038-4df7-8bdb-d71d169b0109\\fdf1e438b88565b1.woff2",
+      "url": "https://person-mild-76525440.figma.site/_woff/v2/NanumMyeongjoExtraBold_2/NanumMyeongjoExtraBold_2-english.woff2"
+    },
+    {
+      "contentType": "image/png",
+      "id": "524765b18392854b",
+      "kind": "image",
+      "name": "8323ac4bd93b1e32eb4a7da69013f8952389fca7.8323ac4b.png",
+      "path": "C:\\Users\\EZEN\\AppData\\Local\\Temp\\browser-use\\assets\\d9af3b21-7038-4df7-8bdb-d71d169b0109\\524765b18392854b.png",
+      "url": "https://person-mild-76525440.figma.site/_components/v2/864820ecbf5d25171826853f1518b0819bea4f65/8323ac4bd93b1e32eb4a7da69013f8952389fca7.8323ac4b.png"
+    },
+    {
+      "contentType": "image/jpeg",
+      "id": "8aa60880819ff64e",
+      "kind": "image",
+      "name": "photo-1630229446420-991180f9b69f",
+      "path": "C:\\Users\\EZEN\\AppData\\Local\\Temp\\browser-use\\assets\\d9af3b21-7038-4df7-8bdb-d71d169b0109\\8aa60880819ff64e",
+      "url": "https://images.unsplash.com/photo-1630229446420-991180f9b69f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixlib=rb-4.1.0&q=80&w=1920"
+    },
+    {
+      "contentType": "image/png",
+      "id": "c5c5e33b7423b0c5",
+      "kind": "image",
+      "name": "4b7f72331258ed66b0617b15ee5c9398d84e99f6.4b7f7233.png",
+      "path": "C:\\Users\\EZEN\\AppData\\Local\\Temp\\browser-use\\assets\\d9af3b21-7038-4df7-8bdb-d71d169b0109\\c5c5e33b7423b0c5.png",
+      "url": "https://person-mild-76525440.figma.site/_components/v2/864820ecbf5d25171826853f1518b0819bea4f65/4b7f72331258ed66b0617b15ee5c9398d84e99f6.4b7f7233.png"
+    },
+    {
+      "contentType": "image/png",
+      "id": "e5c4577e552c7cc7",
+      "kind": "image",
+      "name": "3541fa3c8546282004fd1ec4b6f655cd88f50f11.3541fa3c.png",
+      "path": "C:\\Users\\EZEN\\AppData\\Local\\Temp\\browser-use\\assets\\d9af3b21-7038-4df7-8bdb-d71d169b0109\\e5c4577e552c7cc7.png",
+      "url": "https://person-mild-76525440.figma.site/_components/v2/864820ecbf5d25171826853f1518b0819bea4f65/3541fa3c8546282004fd1ec4b6f655cd88f50f11.3541fa3c.png"
+    },
+    {
+      "contentType": "image/png",
+      "id": "7dd0713feaa197f8",
+      "kind": "image",
+      "name": "c2f36d578e4ec2caea3d4efa04ed723c0010f35e.c2f36d57.png",
+      "path": "C:\\Users\\EZEN\\AppData\\Local\\Temp\\browser-use\\assets\\d9af3b21-7038-4df7-8bdb-d71d169b0109\\7dd0713feaa197f8.png",
+      "url": "https://person-mild-76525440.figma.site/_components/v2/864820ecbf5d25171826853f1518b0819bea4f65/c2f36d578e4ec2caea3d4efa04ed723c0010f35e.c2f36d57.png"
+    },
+    {
+      "contentType": "image/png",
+      "id": "900d4ca46d0a7c13",
+      "kind": "image",
+      "name": "b737f3ea50fde1a3ce7e1c9cd11b6f42696715c6.b737f3ea.png",
+      "path": "C:\\Users\\EZEN\\AppData\\Local\\Temp\\browser-use\\assets\\d9af3b21-7038-4df7-8bdb-d71d169b0109\\900d4ca46d0a7c13.png",
+      "url": "https://person-mild-76525440.figma.site/_components/v2/864820ecbf5d25171826853f1518b0819bea4f65/b737f3ea50fde1a3ce7e1c9cd11b6f42696715c6.b737f3ea.png"
+    },
+    {
+      "contentType": "image/png",
+      "id": "d569bcd0f3e48d71",
+      "kind": "image",
+      "name": "31214fb7ea7183f771b431714e7bd9be1bb3357d.31214fb7.png",
+      "path": "C:\\Users\\EZEN\\AppData\\Local\\Temp\\browser-use\\assets\\d9af3b21-7038-4df7-8bdb-d71d169b0109\\d569bcd0f3e48d71.png",
+      "url": "https://person-mild-76525440.figma.site/_components/v2/864820ecbf5d25171826853f1518b0819bea4f65/31214fb7ea7183f771b431714e7bd9be1bb3357d.31214fb7.png"
+    },
+    {
+      "contentType": "image/png",
+      "id": "1e8adc166c9207fb",
+      "kind": "image",
+      "name": "5769aa08a3eb0f8e9e477ba448e7f9a4c770bf64.5769aa08.png",
+      "path": "C:\\Users\\EZEN\\AppData\\Local\\Temp\\browser-use\\assets\\d9af3b21-7038-4df7-8bdb-d71d169b0109\\1e8adc166c9207fb.png",
+      "url": "https://person-mild-76525440.figma.site/_components/v2/864820ecbf5d25171826853f1518b0819bea4f65/5769aa08a3eb0f8e9e477ba448e7f9a4c770bf64.5769aa08.png"
+    },
+    {
+      "contentType": "image/png",
+      "id": "a98e7f0de83e373d",
+      "kind": "image",
+      "name": "a3072aaa03ad13d81c85648a3023f1436d59c619.a3072aaa.png",
+      "path": "C:\\Users\\EZEN\\AppData\\Local\\Temp\\browser-use\\assets\\d9af3b21-7038-4df7-8bdb-d71d169b0109\\a98e7f0de83e373d.png",
+      "url": "https://person-mild-76525440.figma.site/_components/v2/864820ecbf5d25171826853f1518b0819bea4f65/a3072aaa03ad13d81c85648a3023f1436d59c619.a3072aaa.png"
+    },
+    {
+      "contentType": "image/png",
+      "id": "eb963fa4ebdf4593",
+      "kind": "image",
+      "name": "0de321f7bc9721936e8cc6ef32daafc3ce3171e5.0de321f7.png",
+      "path": "C:\\Users\\EZEN\\AppData\\Local\\Temp\\browser-use\\assets\\d9af3b21-7038-4df7-8bdb-d71d169b0109\\eb963fa4ebdf4593.png",
+      "url": "https://person-mild-76525440.figma.site/_components/v2/864820ecbf5d25171826853f1518b0819bea4f65/0de321f7bc9721936e8cc6ef32daafc3ce3171e5.0de321f7.png"
+    },
+    {
+      "contentType": "image/png",
+      "id": "8cea05f7e4f5872b",
+      "kind": "image",
+      "name": "5fff4d96d65700c0d2e15f0a7c146633b7dcf9da.5fff4d96.png",
+      "path": "C:\\Users\\EZEN\\AppData\\Local\\Temp\\browser-use\\assets\\d9af3b21-7038-4df7-8bdb-d71d169b0109\\8cea05f7e4f5872b.png",
+      "url": "https://person-mild-76525440.figma.site/_components/v2/864820ecbf5d25171826853f1518b0819bea4f65/5fff4d96d65700c0d2e15f0a7c146633b7dcf9da.5fff4d96.png"
+    },
+    {
+      "contentType": "image/png",
+      "id": "743f5f79b74f3049",
+      "kind": "image",
+      "name": "e451bea2612d94fb4fef8bfbac91956f0ee66d40.e451bea2.png",
+      "path": "C:\\Users\\EZEN\\AppData\\Local\\Temp\\browser-use\\assets\\d9af3b21-7038-4df7-8bdb-d71d169b0109\\743f5f79b74f3049.png",
+      "url": "https://person-mild-76525440.figma.site/_components/v2/864820ecbf5d25171826853f1518b0819bea4f65/e451bea2612d94fb4fef8bfbac91956f0ee66d40.e451bea2.png"
+    },
+    {
+      "contentType": "image/png",
+      "id": "fef9759599ee8e64",
+      "kind": "image",
+      "name": "e08bc2817b6abf6f8160f1917ee6d357ce75d277.e08bc281.png",
+      "path": "C:\\Users\\EZEN\\AppData\\Local\\Temp\\browser-use\\assets\\d9af3b21-7038-4df7-8bdb-d71d169b0109\\fef9759599ee8e64.png",
+      "url": "https://person-mild-76525440.figma.site/_components/v2/864820ecbf5d25171826853f1518b0819bea4f65/e08bc2817b6abf6f8160f1917ee6d357ce75d277.e08bc281.png"
+    },
+    {
+      "contentType": "image/png",
+      "id": "b25d81e6e0f63873",
+      "kind": "image",
+      "name": "187d35c045b9894d5f6bc273f42a1248a8cc40c0.187d35c0.png",
+      "path": "C:\\Users\\EZEN\\AppData\\Local\\Temp\\browser-use\\assets\\d9af3b21-7038-4df7-8bdb-d71d169b0109\\b25d81e6e0f63873.png",
+      "url": "https://person-mild-76525440.figma.site/_components/v2/864820ecbf5d25171826853f1518b0819bea4f65/187d35c045b9894d5f6bc273f42a1248a8cc40c0.187d35c0.png"
+    },
+    {
+      "contentType": "image/png",
+      "id": "71763a735e6b4934",
+      "kind": "image",
+      "name": "af9df723bf06a1d928cd6c1de364633985ea7a28.af9df723.png",
+      "path": "C:\\Users\\EZEN\\AppData\\Local\\Temp\\browser-use\\assets\\d9af3b21-7038-4df7-8bdb-d71d169b0109\\71763a735e6b4934.png",
+      "url": "https://person-mild-76525440.figma.site/_components/v2/864820ecbf5d25171826853f1518b0819bea4f65/af9df723bf06a1d928cd6c1de364633985ea7a28.af9df723.png"
+    },
+    {
+      "contentType": "image/png",
+      "id": "b1feec8a6e26ad94",
+      "kind": "image",
+      "name": "ea0952c01d393d3d26f47261a2e856071651ad9b.ea0952c0.png",
+      "path": "C:\\Users\\EZEN\\AppData\\Local\\Temp\\browser-use\\assets\\d9af3b21-7038-4df7-8bdb-d71d169b0109\\b1feec8a6e26ad94.png",
+      "url": "https://person-mild-76525440.figma.site/_components/v2/864820ecbf5d25171826853f1518b0819bea4f65/ea0952c01d393d3d26f47261a2e856071651ad9b.ea0952c0.png"
+    },
+    {
+      "contentType": "image/png",
+      "id": "d366699fb96826ef",
+      "kind": "image",
+      "name": "35cd35800839fc46f72c978a252a85ddbdcf3974.35cd3580.png",
+      "path": "C:\\Users\\EZEN\\AppData\\Local\\Temp\\browser-use\\assets\\d9af3b21-7038-4df7-8bdb-d71d169b0109\\d366699fb96826ef.png",
+      "url": "https://person-mild-76525440.figma.site/_components/v2/864820ecbf5d25171826853f1518b0819bea4f65/35cd35800839fc46f72c978a252a85ddbdcf3974.35cd3580.png"
+    },
+    {
+      "contentType": "image/png",
+      "id": "3d2819eaefb22017",
+      "kind": "image",
+      "name": "bfbdf2ef47faa4234a31f25002a9956bc5dbf0de.bfbdf2ef.png",
+      "path": "C:\\Users\\EZEN\\AppData\\Local\\Temp\\browser-use\\assets\\d9af3b21-7038-4df7-8bdb-d71d169b0109\\3d2819eaefb22017.png",
+      "url": "https://person-mild-76525440.figma.site/_components/v2/864820ecbf5d25171826853f1518b0819bea4f65/bfbdf2ef47faa4234a31f25002a9956bc5dbf0de.bfbdf2ef.png"
+    },
+    {
+      "contentType": "image/png",
+      "id": "061e7c0eb3410ac8",
+      "kind": "image",
+      "name": "303909ad0e613dea0bb9dda10ce672097bec022d.303909ad.png",
+      "path": "C:\\Users\\EZEN\\AppData\\Local\\Temp\\browser-use\\assets\\d9af3b21-7038-4df7-8bdb-d71d169b0109\\061e7c0eb3410ac8.png",
+      "url": "https://person-mild-76525440.figma.site/_components/v2/864820ecbf5d25171826853f1518b0819bea4f65/303909ad0e613dea0bb9dda10ce672097bec022d.303909ad.png"
+    },
+    {
+      "contentType": "image/png",
+      "id": "2094c15fb6a88920",
+      "kind": "image",
+      "name": "fb6d89bed06921bbb712dbcddcc3e9a96ec95e6e.fb6d89be.png",
+      "path": "C:\\Users\\EZEN\\AppData\\Local\\Temp\\browser-use\\assets\\d9af3b21-7038-4df7-8bdb-d71d169b0109\\2094c15fb6a88920.png",
+      "url": "https://person-mild-76525440.figma.site/_components/v2/864820ecbf5d25171826853f1518b0819bea4f65/fb6d89bed06921bbb712dbcddcc3e9a96ec95e6e.fb6d89be.png"
+    },
+    {
+      "contentType": "image/png",
+      "id": "40a6623f27ce51a1",
+      "kind": "image",
+      "name": "4320e540a1d74245b9b5f9d42516ee7fdbf6a0ca.4320e540.png",
+      "path": "C:\\Users\\EZEN\\AppData\\Local\\Temp\\browser-use\\assets\\d9af3b21-7038-4df7-8bdb-d71d169b0109\\40a6623f27ce51a1.png",
+      "url": "https://person-mild-76525440.figma.site/_components/v2/864820ecbf5d25171826853f1518b0819bea4f65/4320e540a1d74245b9b5f9d42516ee7fdbf6a0ca.4320e540.png"
+    },
+    {
+      "contentType": "image/png",
+      "id": "19a9dd384e6d1829",
+      "kind": "image",
+      "name": "6d553751c25e45cc450fee404adc4a7c1be47ee9.6d553751.png",
+      "path": "C:\\Users\\EZEN\\AppData\\Local\\Temp\\browser-use\\assets\\d9af3b21-7038-4df7-8bdb-d71d169b0109\\19a9dd384e6d1829.png",
+      "url": "https://person-mild-76525440.figma.site/_components/v2/864820ecbf5d25171826853f1518b0819bea4f65/6d553751c25e45cc450fee404adc4a7c1be47ee9.6d553751.png"
+    },
+    {
+      "contentType": "image/png",
+      "id": "e96df7a9f97beae1",
+      "kind": "image",
+      "name": "110a74a8fc37d661b06032765ac251e8395c8d9c.110a74a8.png",
+      "path": "C:\\Users\\EZEN\\AppData\\Local\\Temp\\browser-use\\assets\\d9af3b21-7038-4df7-8bdb-d71d169b0109\\e96df7a9f97beae1.png",
+      "url": "https://person-mild-76525440.figma.site/_components/v2/864820ecbf5d25171826853f1518b0819bea4f65/110a74a8fc37d661b06032765ac251e8395c8d9c.110a74a8.png"
+    },
+    {
+      "contentType": "image/png",
+      "id": "6ada4ee77121e771",
+      "kind": "image",
+      "name": "555042dea30d0ed2327b7965757cd4c383eb2dbd.555042de.png",
+      "path": "C:\\Users\\EZEN\\AppData\\Local\\Temp\\browser-use\\assets\\d9af3b21-7038-4df7-8bdb-d71d169b0109\\6ada4ee77121e771.png",
+      "url": "https://person-mild-76525440.figma.site/_components/v2/864820ecbf5d25171826853f1518b0819bea4f65/555042dea30d0ed2327b7965757cd4c383eb2dbd.555042de.png"
+    },
+    {
+      "contentType": "image/png",
+      "id": "fc7363d44cef6552",
+      "kind": "image",
+      "name": "8388effaa27b47ca62c7d88616b433db3df8b969.8388effa.png",
+      "path": "C:\\Users\\EZEN\\AppData\\Local\\Temp\\browser-use\\assets\\d9af3b21-7038-4df7-8bdb-d71d169b0109\\fc7363d44cef6552.png",
+      "url": "https://person-mild-76525440.figma.site/_components/v2/864820ecbf5d25171826853f1518b0819bea4f65/8388effaa27b47ca62c7d88616b433db3df8b969.8388effa.png"
+    },
+    {
+      "contentType": "image/png",
+      "id": "4735eccbf04421a4",
+      "kind": "image",
+      "name": "b0338fd85c7d1fe283a2b9a8a3d6242994d0f493.b0338fd8.png",
+      "path": "C:\\Users\\EZEN\\AppData\\Local\\Temp\\browser-use\\assets\\d9af3b21-7038-4df7-8bdb-d71d169b0109\\4735eccbf04421a4.png",
+      "url": "https://person-mild-76525440.figma.site/_components/v2/864820ecbf5d25171826853f1518b0819bea4f65/b0338fd85c7d1fe283a2b9a8a3d6242994d0f493.b0338fd8.png"
+    },
+    {
+      "contentType": "image/png",
+      "id": "8ce86e4d838c83f6",
+      "kind": "image",
+      "name": "bf71bf196f71ebb62c3e91992770768454f9934e.bf71bf19.png",
+      "path": "C:\\Users\\EZEN\\AppData\\Local\\Temp\\browser-use\\assets\\d9af3b21-7038-4df7-8bdb-d71d169b0109\\8ce86e4d838c83f6.png",
+      "url": "https://person-mild-76525440.figma.site/_components/v2/864820ecbf5d25171826853f1518b0819bea4f65/bf71bf196f71ebb62c3e91992770768454f9934e.bf71bf19.png"
+    },
+    {
+      "contentType": "image/png",
+      "id": "81e8733fa68a78dc",
+      "kind": "image",
+      "name": "71ba0d63583c00e7fa02a4a3024951ea47d1b1ce.71ba0d63.png",
+      "path": "C:\\Users\\EZEN\\AppData\\Local\\Temp\\browser-use\\assets\\d9af3b21-7038-4df7-8bdb-d71d169b0109\\81e8733fa68a78dc.png",
+      "url": "https://person-mild-76525440.figma.site/_components/v2/864820ecbf5d25171826853f1518b0819bea4f65/71ba0d63583c00e7fa02a4a3024951ea47d1b1ce.71ba0d63.png"
+    },
+    {
+      "contentType": "image/png",
+      "id": "239b4f0cabb98c1c",
+      "kind": "image",
+      "name": "fe4bc22170be3f29e55ff606c16c1ac22b56d956.fe4bc221.png",
+      "path": "C:\\Users\\EZEN\\AppData\\Local\\Temp\\browser-use\\assets\\d9af3b21-7038-4df7-8bdb-d71d169b0109\\239b4f0cabb98c1c.png",
+      "url": "https://person-mild-76525440.figma.site/_components/v2/864820ecbf5d25171826853f1518b0819bea4f65/fe4bc22170be3f29e55ff606c16c1ac22b56d956.fe4bc221.png"
+    },
+    {
+      "contentType": "image/png",
+      "id": "c75c60176444e5ff",
+      "kind": "image",
+      "name": "2fde1917e426b926db5bafbdf89202c8a1f7865d.2fde1917.png",
+      "path": "C:\\Users\\EZEN\\AppData\\Local\\Temp\\browser-use\\assets\\d9af3b21-7038-4df7-8bdb-d71d169b0109\\c75c60176444e5ff.png",
+      "url": "https://person-mild-76525440.figma.site/_components/v2/864820ecbf5d25171826853f1518b0819bea4f65/2fde1917e426b926db5bafbdf89202c8a1f7865d.2fde1917.png"
+    },
+    {
+      "contentType": "image/png",
+      "id": "a39260ab3ccd8ed1",
+      "kind": "image",
+      "name": "419278ed171a056717116063dfcabae49028602e.419278ed.png",
+      "path": "C:\\Users\\EZEN\\AppData\\Local\\Temp\\browser-use\\assets\\d9af3b21-7038-4df7-8bdb-d71d169b0109\\a39260ab3ccd8ed1.png",
+      "url": "https://person-mild-76525440.figma.site/_components/v2/864820ecbf5d25171826853f1518b0819bea4f65/419278ed171a056717116063dfcabae49028602e.419278ed.png"
+    },
+    {
+      "contentType": "image/png",
+      "id": "43787105664786dc",
+      "kind": "image",
+      "name": "846d291de84dde3c9d61fadfb99f0a4153e08ebf.846d291d.png",
+      "path": "C:\\Users\\EZEN\\AppData\\Local\\Temp\\browser-use\\assets\\d9af3b21-7038-4df7-8bdb-d71d169b0109\\43787105664786dc.png",
+      "url": "https://person-mild-76525440.figma.site/_components/v2/864820ecbf5d25171826853f1518b0819bea4f65/846d291de84dde3c9d61fadfb99f0a4153e08ebf.846d291d.png"
+    },
+    {
+      "contentType": "image/png",
+      "id": "4f3c656a1cb6d8fa",
+      "kind": "image",
+      "name": "6f6b17f9981d70cb5ee1c49237d72c2584ea0957.6f6b17f9.png",
+      "path": "C:\\Users\\EZEN\\AppData\\Local\\Temp\\browser-use\\assets\\d9af3b21-7038-4df7-8bdb-d71d169b0109\\4f3c656a1cb6d8fa.png",
+      "url": "https://person-mild-76525440.figma.site/_components/v2/864820ecbf5d25171826853f1518b0819bea4f65/6f6b17f9981d70cb5ee1c49237d72c2584ea0957.6f6b17f9.png"
+    },
+    {
+      "contentType": "image/svg+xml",
+      "id": "facd8cef9d374f43",
+      "kind": "image",
+      "name": "svg-1",
+      "path": "C:\\Users\\EZEN\\AppData\\Local\\Temp\\browser-use\\assets\\d9af3b21-7038-4df7-8bdb-d71d169b0109\\facd8cef9d374f43.svg",
+      "url": "inline-svg:facd8cef9d374f43"
+    },
+    {
+      "contentType": "image/svg+xml",
+      "id": "e65cf53e4348f1d5",
+      "kind": "image",
+      "name": "svg-2",
+      "path": "C:\\Users\\EZEN\\AppData\\Local\\Temp\\browser-use\\assets\\d9af3b21-7038-4df7-8bdb-d71d169b0109\\e65cf53e4348f1d5.svg",
+      "url": "inline-svg:e65cf53e4348f1d5"
+    },
+    {
+      "contentType": "image/svg+xml",
+      "id": "275af3b6575219f9",
+      "kind": "image",
+      "name": "svg-3",
+      "path": "C:\\Users\\EZEN\\AppData\\Local\\Temp\\browser-use\\assets\\d9af3b21-7038-4df7-8bdb-d71d169b0109\\275af3b6575219f9.svg",
+      "url": "inline-svg:275af3b6575219f9"
+    },
+    {
+      "contentType": "image/svg+xml",
+      "id": "ea5bfa303691d2aa",
+      "kind": "image",
+      "name": "svg-4",
+      "path": "C:\\Users\\EZEN\\AppData\\Local\\Temp\\browser-use\\assets\\d9af3b21-7038-4df7-8bdb-d71d169b0109\\ea5bfa303691d2aa.svg",
+      "url": "inline-svg:ea5bfa303691d2aa"
+    },
+    {
+      "contentType": "image/svg+xml",
+      "id": "7e10a40d93407613",
+      "kind": "image",
+      "name": "svg-5",
+      "path": "C:\\Users\\EZEN\\AppData\\Local\\Temp\\browser-use\\assets\\d9af3b21-7038-4df7-8bdb-d71d169b0109\\7e10a40d93407613.svg",
+      "url": "inline-svg:7e10a40d93407613"
+    },
+    {
+      "contentType": "image/svg+xml",
+      "id": "fa5bd0f6c82efefc",
+      "kind": "image",
+      "name": "svg-6",
+      "path": "C:\\Users\\EZEN\\AppData\\Local\\Temp\\browser-use\\assets\\d9af3b21-7038-4df7-8bdb-d71d169b0109\\fa5bd0f6c82efefc.svg",
+      "url": "inline-svg:fa5bd0f6c82efefc"
+    },
+    {
+      "contentType": "image/svg+xml",
+      "id": "e7bd49fcc8cfb6a9",
+      "kind": "image",
+      "name": "svg-7",
+      "path": "C:\\Users\\EZEN\\AppData\\Local\\Temp\\browser-use\\assets\\d9af3b21-7038-4df7-8bdb-d71d169b0109\\e7bd49fcc8cfb6a9.svg",
+      "url": "inline-svg:e7bd49fcc8cfb6a9"
+    },
+    {
+      "contentType": "image/svg+xml",
+      "id": "14ef3f375434d2ed",
+      "kind": "image",
+      "name": "svg-8",
+      "path": "C:\\Users\\EZEN\\AppData\\Local\\Temp\\browser-use\\assets\\d9af3b21-7038-4df7-8bdb-d71d169b0109\\14ef3f375434d2ed.svg",
+      "url": "inline-svg:14ef3f375434d2ed"
+    },
+    {
+      "contentType": "image/svg+xml",
+      "id": "317e66421f71066a",
+      "kind": "image",
+      "name": "svg-9",
+      "path": "C:\\Users\\EZEN\\AppData\\Local\\Temp\\browser-use\\assets\\d9af3b21-7038-4df7-8bdb-d71d169b0109\\317e66421f71066a.svg",
+      "url": "inline-svg:317e66421f71066a"
+    },
+    {
+      "contentType": "image/svg+xml",
+      "id": "a3e51bbd7e3f82a5",
+      "kind": "image",
+      "name": "svg-10",
+      "path": "C:\\Users\\EZEN\\AppData\\Local\\Temp\\browser-use\\assets\\d9af3b21-7038-4df7-8bdb-d71d169b0109\\a3e51bbd7e3f82a5.svg",
+      "url": "inline-svg:a3e51bbd7e3f82a5"
+    },
+    {
+      "contentType": "image/svg+xml",
+      "id": "4aed1e0e4ad8b254",
+      "kind": "image",
+      "name": "svg-11",
+      "path": "C:\\Users\\EZEN\\AppData\\Local\\Temp\\browser-use\\assets\\d9af3b21-7038-4df7-8bdb-d71d169b0109\\4aed1e0e4ad8b254.svg",
+      "url": "inline-svg:4aed1e0e4ad8b254"
+    },
+    {
+      "contentType": "image/svg+xml",
+      "id": "61db6cf1d3d69aa7",
+      "kind": "image",
+      "name": "svg-12",
+      "path": "C:\\Users\\EZEN\\AppData\\Local\\Temp\\browser-use\\assets\\d9af3b21-7038-4df7-8bdb-d71d169b0109\\61db6cf1d3d69aa7.svg",
+      "url": "inline-svg:61db6cf1d3d69aa7"
+    },
+    {
+      "contentType": "image/svg+xml",
+      "id": "4e4c3a9d2d689eff",
+      "kind": "image",
+      "name": "svg-13",
+      "path": "C:\\Users\\EZEN\\AppData\\Local\\Temp\\browser-use\\assets\\d9af3b21-7038-4df7-8bdb-d71d169b0109\\4e4c3a9d2d689eff.svg",
+      "url": "inline-svg:4e4c3a9d2d689eff"
+    },
+    {
+      "contentType": "image/svg+xml",
+      "id": "ab5811d9fc229121",
+      "kind": "image",
+      "name": "svg-14",
+      "path": "C:\\Users\\EZEN\\AppData\\Local\\Temp\\browser-use\\assets\\d9af3b21-7038-4df7-8bdb-d71d169b0109\\ab5811d9fc229121.svg",
+      "url": "inline-svg:ab5811d9fc229121"
+    },
+    {
+      "contentType": "image/svg+xml",
+      "id": "600bcbaa45349557",
+      "kind": "image",
+      "name": "svg-15",
+      "path": "C:\\Users\\EZEN\\AppData\\Local\\Temp\\browser-use\\assets\\d9af3b21-7038-4df7-8bdb-d71d169b0109\\600bcbaa45349557.svg",
+      "url": "inline-svg:600bcbaa45349557"
+    },
+    {
+      "contentType": "image/svg+xml",
+      "id": "95162dc2188b3fc1",
+      "kind": "image",
+      "name": "svg-16",
+      "path": "C:\\Users\\EZEN\\AppData\\Local\\Temp\\browser-use\\assets\\d9af3b21-7038-4df7-8bdb-d71d169b0109\\95162dc2188b3fc1.svg",
+      "url": "inline-svg:95162dc2188b3fc1"
+    },
+    {
+      "contentType": "image/svg+xml",
+      "id": "b654a0eee18e9267",
+      "kind": "image",
+      "name": "svg-17",
+      "path": "C:\\Users\\EZEN\\AppData\\Local\\Temp\\browser-use\\assets\\d9af3b21-7038-4df7-8bdb-d71d169b0109\\b654a0eee18e9267.svg",
+      "url": "inline-svg:b654a0eee18e9267"
+    },
+    {
+      "contentType": "image/svg+xml",
+      "id": "a3471c586c4ba103",
+      "kind": "image",
+      "name": "svg-18",
+      "path": "C:\\Users\\EZEN\\AppData\\Local\\Temp\\browser-use\\assets\\d9af3b21-7038-4df7-8bdb-d71d169b0109\\a3471c586c4ba103.svg",
+      "url": "inline-svg:a3471c586c4ba103"
+    },
+    {
+      "contentType": "image/svg+xml",
+      "id": "27976f31923c721b",
+      "kind": "image",
+      "name": "svg-19",
+      "path": "C:\\Users\\EZEN\\AppData\\Local\\Temp\\browser-use\\assets\\d9af3b21-7038-4df7-8bdb-d71d169b0109\\27976f31923c721b.svg",
+      "url": "inline-svg:27976f31923c721b"
+    },
+    {
+      "contentType": "image/svg+xml",
+      "id": "5a56522b4634c98e",
+      "kind": "image",
+      "name": "svg-20",
+      "path": "C:\\Users\\EZEN\\AppData\\Local\\Temp\\browser-use\\assets\\d9af3b21-7038-4df7-8bdb-d71d169b0109\\5a56522b4634c98e.svg",
+      "url": "inline-svg:5a56522b4634c98e"
+    },
+    {
+      "contentType": "image/svg+xml",
+      "id": "70ae83911e212c05",
+      "kind": "image",
+      "name": "svg-21",
+      "path": "C:\\Users\\EZEN\\AppData\\Local\\Temp\\browser-use\\assets\\d9af3b21-7038-4df7-8bdb-d71d169b0109\\70ae83911e212c05.svg",
+      "url": "inline-svg:70ae83911e212c05"
+    },
+    {
+      "contentType": "image/svg+xml",
+      "id": "c7b4902f45f67945",
+      "kind": "image",
+      "name": "svg-22",
+      "path": "C:\\Users\\EZEN\\AppData\\Local\\Temp\\browser-use\\assets\\d9af3b21-7038-4df7-8bdb-d71d169b0109\\c7b4902f45f67945.svg",
+      "url": "inline-svg:c7b4902f45f67945"
+    },
+    {
+      "contentType": "image/svg+xml",
+      "id": "6799f267b48ba0ee",
+      "kind": "image",
+      "name": "svg-23",
+      "path": "C:\\Users\\EZEN\\AppData\\Local\\Temp\\browser-use\\assets\\d9af3b21-7038-4df7-8bdb-d71d169b0109\\6799f267b48ba0ee.svg",
+      "url": "inline-svg:6799f267b48ba0ee"
+    },
+    {
+      "contentType": "image/svg+xml",
+      "id": "1fa34388931d4290",
+      "kind": "image",
+      "name": "svg-24",
+      "path": "C:\\Users\\EZEN\\AppData\\Local\\Temp\\browser-use\\assets\\d9af3b21-7038-4df7-8bdb-d71d169b0109\\1fa34388931d4290.svg",
+      "url": "inline-svg:1fa34388931d4290"
+    },
+    {
+      "contentType": "image/svg+xml",
+      "id": "5c2fe0fbe6639543",
+      "kind": "image",
+      "name": "svg-25",
+      "path": "C:\\Users\\EZEN\\AppData\\Local\\Temp\\browser-use\\assets\\d9af3b21-7038-4df7-8bdb-d71d169b0109\\5c2fe0fbe6639543.svg",
+      "url": "inline-svg:5c2fe0fbe6639543"
+    },
+    {
+      "contentType": "image/svg+xml",
+      "id": "972b107ab36742ee",
+      "kind": "image",
+      "name": "svg-26",
+      "path": "C:\\Users\\EZEN\\AppData\\Local\\Temp\\browser-use\\assets\\d9af3b21-7038-4df7-8bdb-d71d169b0109\\972b107ab36742ee.svg",
+      "url": "inline-svg:972b107ab36742ee"
+    },
+    {
+      "contentType": "image/svg+xml",
+      "id": "27cfb9e63f435d11",
+      "kind": "image",
+      "name": "svg-27",
+      "path": "C:\\Users\\EZEN\\AppData\\Local\\Temp\\browser-use\\assets\\d9af3b21-7038-4df7-8bdb-d71d169b0109\\27cfb9e63f435d11.svg",
+      "url": "inline-svg:27cfb9e63f435d11"
+    },
+    {
+      "contentType": "image/svg+xml",
+      "id": "c7329a5667a547fa",
+      "kind": "image",
+      "name": "svg-28",
+      "path": "C:\\Users\\EZEN\\AppData\\Local\\Temp\\browser-use\\assets\\d9af3b21-7038-4df7-8bdb-d71d169b0109\\c7329a5667a547fa.svg",
+      "url": "inline-svg:c7329a5667a547fa"
+    },
+    {
+      "contentType": "image/svg+xml",
+      "id": "75542533f35624d9",
+      "kind": "image",
+      "name": "svg-29",
+      "path": "C:\\Users\\EZEN\\AppData\\Local\\Temp\\browser-use\\assets\\d9af3b21-7038-4df7-8bdb-d71d169b0109\\75542533f35624d9.svg",
+      "url": "inline-svg:75542533f35624d9"
+    },
+    {
+      "contentType": "image/svg+xml",
+      "id": "f98b4b35efe7b58c",
+      "kind": "image",
+      "name": "svg-30",
+      "path": "C:\\Users\\EZEN\\AppData\\Local\\Temp\\browser-use\\assets\\d9af3b21-7038-4df7-8bdb-d71d169b0109\\f98b4b35efe7b58c.svg",
+      "url": "inline-svg:f98b4b35efe7b58c"
+    },
+    {
+      "contentType": "image/svg+xml",
+      "id": "251e8214f638aab5",
+      "kind": "image",
+      "name": "svg-31",
+      "path": "C:\\Users\\EZEN\\AppData\\Local\\Temp\\browser-use\\assets\\d9af3b21-7038-4df7-8bdb-d71d169b0109\\251e8214f638aab5.svg",
+      "url": "inline-svg:251e8214f638aab5"
+    },
+    {
+      "contentType": "image/svg+xml",
+      "id": "3cd3e315a5e8fbc1",
+      "kind": "image",
+      "name": "svg-32",
+      "path": "C:\\Users\\EZEN\\AppData\\Local\\Temp\\browser-use\\assets\\d9af3b21-7038-4df7-8bdb-d71d169b0109\\3cd3e315a5e8fbc1.svg",
+      "url": "inline-svg:3cd3e315a5e8fbc1"
+    },
+    {
+      "contentType": "image/svg+xml",
+      "id": "c73584579e69f240",
+      "kind": "image",
+      "name": "svg-33",
+      "path": "C:\\Users\\EZEN\\AppData\\Local\\Temp\\browser-use\\assets\\d9af3b21-7038-4df7-8bdb-d71d169b0109\\c73584579e69f240.svg",
+      "url": "inline-svg:c73584579e69f240"
+    },
+    {
+      "contentType": "image/svg+xml",
+      "id": "08a640f95f14f88c",
+      "kind": "image",
+      "name": "svg-34",
+      "path": "C:\\Users\\EZEN\\AppData\\Local\\Temp\\browser-use\\assets\\d9af3b21-7038-4df7-8bdb-d71d169b0109\\08a640f95f14f88c.svg",
+      "url": "inline-svg:08a640f95f14f88c"
+    },
+    {
+      "contentType": "image/svg+xml",
+      "id": "f7f5cb7a333da095",
+      "kind": "image",
+      "name": "svg-35",
+      "path": "C:\\Users\\EZEN\\AppData\\Local\\Temp\\browser-use\\assets\\d9af3b21-7038-4df7-8bdb-d71d169b0109\\f7f5cb7a333da095.svg",
+      "url": "inline-svg:f7f5cb7a333da095"
+    },
+    {
+      "contentType": "image/svg+xml",
+      "id": "e17472c5e5a3f121",
+      "kind": "image",
+      "name": "svg-36",
+      "path": "C:\\Users\\EZEN\\AppData\\Local\\Temp\\browser-use\\assets\\d9af3b21-7038-4df7-8bdb-d71d169b0109\\e17472c5e5a3f121.svg",
+      "url": "inline-svg:e17472c5e5a3f121"
+    },
+    {
+      "contentType": "image/svg+xml",
+      "id": "276bf8b3f80f6eaf",
+      "kind": "image",
+      "name": "svg-37",
+      "path": "C:\\Users\\EZEN\\AppData\\Local\\Temp\\browser-use\\assets\\d9af3b21-7038-4df7-8bdb-d71d169b0109\\276bf8b3f80f6eaf.svg",
+      "url": "inline-svg:276bf8b3f80f6eaf"
+    },
+    {
+      "contentType": "image/svg+xml",
+      "id": "921d669b596328e7",
+      "kind": "image",
+      "name": "svg-38",
+      "path": "C:\\Users\\EZEN\\AppData\\Local\\Temp\\browser-use\\assets\\d9af3b21-7038-4df7-8bdb-d71d169b0109\\921d669b596328e7.svg",
+      "url": "inline-svg:921d669b596328e7"
+    },
+    {
+      "contentType": "image/svg+xml",
+      "id": "2cdf2bdc9a28499d",
+      "kind": "image",
+      "name": "svg-39",
+      "path": "C:\\Users\\EZEN\\AppData\\Local\\Temp\\browser-use\\assets\\d9af3b21-7038-4df7-8bdb-d71d169b0109\\2cdf2bdc9a28499d.svg",
+      "url": "inline-svg:2cdf2bdc9a28499d"
+    },
+    {
+      "contentType": "image/svg+xml",
+      "id": "1a4be67ed4b73553",
+      "kind": "image",
+      "name": "svg-40",
+      "path": "C:\\Users\\EZEN\\AppData\\Local\\Temp\\browser-use\\assets\\d9af3b21-7038-4df7-8bdb-d71d169b0109\\1a4be67ed4b73553.svg",
+      "url": "inline-svg:1a4be67ed4b73553"
+    }
+  ],
+  "failures": []
+}

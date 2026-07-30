@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>N Seoul Tower — Intro</title>
+  <link rel="stylesheet" href="assets/css/intro.css">
+</head>
+<body>
+  <main class="intro" aria-label="N Seoul Tower introduction">
+    <video id="introVideo" class="intro__video" autoplay muted playsinline preload="auto">
+      <source src="assets/video/4season_video.mp4" type="video/mp4">
+    </video>
+    <div class="intro__shade" aria-hidden="true"></div>
+    <div class="intro__brand" aria-live="polite">
+      <span>N</span> SEOUL TOWER
+    </div>
+    <button id="skipIntro" class="intro__skip" type="button">SKIP <span aria-hidden="true">→</span></button>
+    <p id="introStatus" class="intro__status">Experience the seasons of Seoul</p>
+  </main>
+  <script src="assets/js/intro.js"></script>
+</body>
+</html>
