@@ -62,7 +62,7 @@
     const listButtons = [...eventList.querySelectorAll(':scope > button')].slice(0, cards.length);
     let active = cards.length - 1;
     const renderStack = () => {
-      const compactStack = window.matchMedia('(max-width: 767px)').matches;
+      const compactStack = window.matchMedia('(max-width: 1023px)').matches;
       cards.forEach((card, index) => {
         const depth = (active - index + cards.length) % cards.length;
         card.style.zIndex = String(30 - depth);
