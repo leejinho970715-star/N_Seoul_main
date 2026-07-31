@@ -9,7 +9,7 @@
   let index = 0;
   let moving = false;
 
-  const goToMain = () => { window.location.replace('index.html'); };
+  const goToMain = () => { window.location.replace('index.html#main'); };
   const playCurrent = () => {
     video.src = videos[index].src;
     video.load();
