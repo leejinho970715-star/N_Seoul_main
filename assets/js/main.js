@@ -161,6 +161,23 @@
   // Restaurant: slow automatic rolling with no horizontal drag or scroll interaction.
   if (restaurantRail) {
     const track = restaurantRail.firstElementChild;
+    if (track && !track.querySelector('[data-restaurant="n-terrace"]')) {
+      const nTerraceSlide = document.createElement('div');
+      nTerraceSlide.dataset.restaurant = 'n-terrace';
+      nTerraceSlide.className = 'n-terrace-card relative rounded-[10px] overflow-hidden flex-shrink-0 group cursor-pointer';
+      nTerraceSlide.style.cssText = 'width:clamp(260px,26.25vw,504px);height:clamp(320px,29.5vw,566px);';
+      nTerraceSlide.innerHTML = `
+        <img src="assets/figma/N_Terrace.png" alt="N Terrace" class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-105">
+        <div class="absolute inset-0" style="background-image:linear-gradient(rgba(0,0,0,0) 0%,rgba(0,0,0,0) 48%,rgba(0,0,0,.52) 62%,rgba(0,0,0,.62) 100%);"></div>
+        <div class="absolute inset-0 rounded-[10px]" style="background-image:linear-gradient(rgba(0,0,0,0) 0%,rgba(121,178,46,.56) 100%);"></div>
+        <div class="absolute left-8 bottom-8 right-8">
+          <p style="font-family:Pretendard,sans-serif;font-weight:500;font-size:28px;color:#fff;line-height:1.3;">N Terrace</p>
+          <div class="flex items-center gap-5 mt-1"><span style="font-family:Pretendard,sans-serif;font-size:18px;color:#fff;">11:00 ~ 20:00</span><span style="display:inline-block;width:1px;height:23px;background:#d4d4d4;"></span><span style="font-family:Pretendard,sans-serif;font-size:18px;color:#fff;">T1 Floor</span></div>
+          <p class="mt-4" style="font-family:Pretendard,sans-serif;font-size:18px;color:#fff;line-height:1.3;">The highest terrace cafe &amp; bar in Seoul</p>
+          <div class="mt-3"><button class="flex flex-col items-start cursor-pointer hover:opacity-75 transition-opacity group"><span style="font-family:Pretendard,sans-serif;font-weight:400;font-size:18px;color:#fafafa;line-height:1.3;margin-bottom:-5px;">Detail View</span><svg width="110" height="15" fill="none" viewBox="0 0 110 15"><path d="M1.5 7.5 Q55 1.5 106 7.5" stroke="#79B22E" stroke-width="3" stroke-linecap="round"></path><path d="M99 3.5 L108 7.5 L99 11.5" fill="#79B22E"></path></svg></button></div>
+        </div>`;
+      track.append(nTerraceSlide);
+    }
     const slides = track ? [...track.children] : [];
     const section = restaurantRail.closest('section');
     const rstTop = section?.querySelector('.rst-top');
@@ -184,12 +201,15 @@
     slideControls.innerHTML = '<button type="button" class="restaurant-control restaurant-control--prev" aria-label="Previous restaurant">‹</button><button type="button" class="restaurant-control restaurant-control--next" aria-label="Next restaurant">›</button>';
     progress.insertAdjacentElement('afterend', slideControls);
     let active = 0;
+    let dragStartX = null;
+    let dragStartOffset = 0;
+    let dragOffset = 0;
+    let isDragging = false;
     const maxOffset = () => Math.max(0, track.scrollWidth - restaurantRail.clientWidth);
-    const renderRail = instant => {
-      const offset = Math.min(slides[active]?.offsetLeft || 0, maxOffset());
+    const applyOffset = (offset, instant) => {
       track.style.transition = instant ? 'none' : 'transform 1.5s cubic-bezier(.22,1,.36,1)';
       track.style.transform = `translate3d(${-offset}px, 0, 0)`;
-      const ratio = slides.length > 1 ? active / (slides.length - 1) : 0;
+      const ratio = maxOffset() ? offset / maxOffset() : 0;
       progressFill.style.width = `${Math.max(8, ratio * 100)}%`;
       const railCenter = offset + restaurantRail.clientWidth / 2;
       const featured = slides.reduce((closestIndex, slide, index) => {
@@ -201,17 +221,48 @@
         slide.classList.toggle('is-muted', Math.abs(index - featured) > 1);
       });
     };
+    const renderRail = instant => applyOffset(Math.min(slides[active]?.offsetLeft || 0, maxOffset()), instant);
     const moveBy = direction => {
       active = (active + direction + slides.length) % slides.length;
       renderRail(false);
     };
+    const nearestSlide = offset => slides.reduce((closestIndex, slide, index) => {
+      const closestOffset = Math.min(slides[closestIndex].offsetLeft, maxOffset());
+      const slideOffset = Math.min(slide.offsetLeft, maxOffset());
+      return Math.abs(slideOffset - offset) < Math.abs(closestOffset - offset) ? index : closestIndex;
+    }, 0);
+    const finishDrag = () => {
+      if (!isDragging) return;
+      isDragging = false;
+      dragStartX = null;
+      restaurantRail.classList.remove('is-dragging');
+      active = nearestSlide(dragOffset);
+      renderRail(false);
+    };
+    restaurantRail.addEventListener('pointerdown', event => {
+      if (event.pointerType === 'mouse' && event.button !== 0) return;
+      dragStartX = event.clientX;
+      dragStartOffset = Math.min(slides[active]?.offsetLeft || 0, maxOffset());
+      dragOffset = dragStartOffset;
+      isDragging = true;
+      restaurantRail.classList.add('is-dragging');
+      restaurantRail.setPointerCapture(event.pointerId);
+    });
+    restaurantRail.addEventListener('pointermove', event => {
+      if (!isDragging || dragStartX === null) return;
+      dragOffset = Math.max(0, Math.min(maxOffset(), dragStartOffset - (event.clientX - dragStartX)));
+      applyOffset(dragOffset, true);
+    });
+    restaurantRail.addEventListener('pointerup', finishDrag);
+    restaurantRail.addEventListener('pointercancel', finishDrag);
+    restaurantRail.addEventListener('lostpointercapture', finishDrag);
     slideControls.querySelector('.restaurant-control--prev').addEventListener('click', () => moveBy(-1));
     slideControls.querySelector('.restaurant-control--next').addEventListener('click', () => moveBy(1));
     window.addEventListener('resize', () => renderRail(true));
     renderRail(true);
     window.setInterval(() => {
-      moveBy(1);
-    }, 5200);
+      if (!isDragging) moveBy(1);
+    }, 2000);
   }
 
   // Gift Goods: scroll-progress parallax with counter-moving product tiles, inspired by the referenced split-motion section.
