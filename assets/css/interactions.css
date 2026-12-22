@@ -37,3 +37,22 @@ header.is-gnb-open{background:#09172b!important;backdrop-filter:none!important}h
 @media(min-width:768px) and (max-width:1023px){.ev-stack{width:calc(100% - 48px)!important;max-width:none!important;min-height:720px!important;height:720px!important;flex:none!important;align-self:center!important;margin-top:24px!important}.ev-stack>div{width:calc(100% - 48px)!important}}
 @media(max-width:1023px){section[style*="padding-top: 200px"]{padding-top:clamp(96px,15vw,140px)!important}section[style*="padding-bottom: 200px"]{padding-bottom:clamp(96px,15vw,140px)!important}.rst-section .rst-top{padding-top:clamp(112px,16vw,150px)!important}.rst-section .rst-bot{padding-bottom:28px!important}.rst-section .rst-carousel>div>div{width:min(46vw,380px)!important;height:clamp(340px,55vw,440px)!important}.rst-section .rst-carousel p.mt-1{white-space:normal!important;overflow-wrap:anywhere!important}.restaurant-progress{margin:36px auto 28px!important}.restaurant-controls{margin-bottom:32px!important}}
 @media(max-width:767px){header [class*="max-w-[1920px]"],section [class*="max-w-[1920px]"],section [class*="max-w-[1600px]"],footer [class*="max-w-[1920px]"]{width:calc(100% - 32px)!important}.rst-section .rst-top p{width:calc(100% - 32px)}.rst-section .rst-carousel>div>div{width:calc(100vw - 64px)!important;height:clamp(340px,108vw,430px)!important}.restaurant-progress{width:calc(100% - 64px)!important;margin-top:28px!important}.restaurant-controls{margin-bottom:20px!important}section.bg-white.overflow-hidden>div.overflow-hidden>p{font-size:clamp(40px,11vw,64px)!important;letter-spacing:-.04em!important;white-space:normal!important}.rst-section .rst-carousel p.mt-1,.rc-heading p:last-child{white-space:normal!important;overflow-wrap:anywhere!important}}
+
+/* Align content without constraining the full-width backgrounds. */
+@media (min-width: 768px) {
+  header [class*="max-w-[1920px]"],
+  section [class*="max-w-[1920px]"],
+  section [class*="max-w-[1600px]"],
+  footer [class*="max-w-[1920px]"],
+  .rst-section [class*="max-w-[1920px]"],
+  .rst-section [class*="max-w-[1600px]"],
+  .rst-section .rst-top p, .rst-section .rst-carousel, .restaurant-progress {
+    width: min(80%, 1600px) !important;
+    padding-inline: 0 !important;
+    margin-inline: auto !important;
+  }
+}
+@media (min-width: 1024px) and (max-width: 1399px) {
+  header nav.hidden.lg\:flex { gap: 4px; }
+  header nav.hidden.lg\:flex button { padding-inline: 0.65vw; font-size: 16px !important; }
+}
